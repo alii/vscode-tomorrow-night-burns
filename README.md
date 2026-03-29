@@ -1,6 +1,7 @@
 Also see: https://github.com/alii/zed-tomorrow-night-burns
 
-![Screenshot](./screnshot.png)
+*![Screenshot](screenshot.png)
+
 
 # tomorrow-night-burns for VSCode
 
